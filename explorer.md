@@ -21,7 +21,6 @@ nav_title: "Explorer"
    alt="scan of a 1916 platen printing press"
    caption="Figure 2: C&P Job Press; PolyCam - 150 frames. 11.16.26 (drag to rotate, scroll to zoom)." %}
 
-
 <div id="scan_3"></div> 
 
 {% include model-viewer.html
