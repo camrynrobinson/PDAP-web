@@ -1,6 +1,6 @@
 ---
 title: "Week Two Exercise"
-order: 1
+order: 2
 date: 2026-11-06
 skill: "Learning to Read Code"
 ---
