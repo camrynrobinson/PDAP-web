@@ -10,7 +10,7 @@ title: "Communicating Findings"
 
 ## 1. Research Question
 
-Printing technology is fascinating and we take it for granted. I want to communicate how cool printing presses are - specifically the Chandler and Price press in the Book Arts Lab - to a broader audience than it is presently available to. Because the press is massive and heavy, it's only accessible if you can go into the B.A.L. If I can make a 3d model, then people can look at it from anywhere. How does this goal affect my interactions with the press?
+Printing technology is fascinating and we take it for granted. I want to communicate how cool printing presses are - specifically the Chandler and Price press in the Book Arts Lab - to a broader audience than it is presently available to. Because the press is massive and heavy, it’s only accessible if you can go into the B.A.L. If I can make a 3d model, then people can look at it from anywhere. How does this goal affect my interactions with the press?
 
 </section>
 
