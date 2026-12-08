@@ -4,13 +4,13 @@ title: "Communicating Findings"
 
 # {{ site.title }}
 
-*A one-page research report. See [Paradata](paradata.md) for methodological choices, issues, and implications, and [Practice Exercises](exercises.md) for skill-building logs.*
+*A one-page research summary. See [Paradata](paradata.md) for methodological choices/issues/implications, [Practice Exercises](exercises.md) for skill-building logs, and [Explore](explore.md) for 3d models.*
 
 <section id="question" class="section-block" markdown="1">
 
 ## 1. Research Question
 
-State your question of interest clearly here. Why does it matter, and what scope did you set?
+Printing technology is fascinating and we take it for granted. I want to communicate how cool printing presses are - specifically the Chandler and Price press in the Book Arts Lab - to a broader audience than it is presently available to. Because the press is massive and heavy, it's only accessible if you can go into the B.A.L. If I can make a 3d model, then people can look at it from anywhere. How does this goal affect my interactions with the press?
 
 </section>
 
@@ -18,11 +18,22 @@ State your question of interest clearly here. Why does it matter, and what scope
 
 ## 2. Data Collection Strategy & Tool
 
-Explain how you designed and built your collection strategy/tool (stored in [`tools/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/tools)).
+### Model 
 
-* **Source / target:** ...
-* **Tool built:** ...
-* **Collection rules / scope:** ...
+I went through a number of strategies before finally settling on an approach that worked: See [Paradata](paradata.md) and [Exercises](exercises.md) for more on the progression. 
+
+Ultimately what ended up working the best was:
+1. Using [PolyCam](https://poly.cam/) and [RealityScan](https://www.realityscan.com/) on my iPhone to scan the press
+2. Exporting those captures from my phone to my computer as .glb files
+3. Using [OptimizeGLB](https://optimizeglb.com/) to reduce the file sizes 
+4. Using Dr. Graham's template to create a GitHub Pages website 
+5. Using Dr. Graham's code snippets to add model viewers
+6. Uploading reduced files to the website
+
+
+### Press
+
+To learn about the press itself, I reached out to Senior Archivist Patti Harper and Master Printer Larry Thompson from the Book Arts Lab; they very graciously shared with me access to the press for scanning and a collection of information about the press's history which they had collected throughout their time at Carleton. This project would have been impossible without them and I am incredibly grateful for their patience and cooperation. 
 
 </section>
 
@@ -40,9 +51,11 @@ Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/
 
 Communicate your findings in this section. 
 
-You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
+<!-- You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
 
-<table>
+--> 
+
+<!-- <table>
   <thead>
     <tr>
       <th>Category</th>
@@ -61,8 +74,11 @@ You might also wish to create a table summarizing your findings; the table below
   </tbody>
 </table>
 
+-->
+
 <!-- To add a chart uploaded to assets/images/, uncomment and update the filename:
 ![Chart description]({{ '/assets/images/my-chart.png' | relative_url }})
+
 -->
 
 </section>
