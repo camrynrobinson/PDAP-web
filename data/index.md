@@ -2,6 +2,4 @@
 title: "Data Transformations"
 ---
 
-# What goes here?
-
-You could talk about your raw data, your processed data; you could talk about how what gets counted, counts etc; what is the nature of the materials you've collected/studied, and how have these been transformed? What kinds of measures, calculations, visualizations have you done? What assumptions do these choices require or imply?
+My data is a mess and although this is the way I am used to operating, I wonder how my process might have been improved by keeping things properly structured and organized from the beginning. Because my data was mostly photos and I worked on it in distinct stages (importing photo batches for processing in colmap, importing models to adjust in Blender, etc.) my organizational method was essentially just using different file naming conventions to keep track of things. 
