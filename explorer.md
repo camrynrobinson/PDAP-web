@@ -10,11 +10,22 @@ nav_title: "Explorer"
 
 ---
 
-## About the Press
+## About the Press:
+
+(Information from plaque which used to stand next to the press while it was on display in the library)
+   - Chandler and Price Platen Printing Press, also known as a "job/jobbing press" or a "jobber".
+   - Manufactured 1916 in Cleveland, Ohio. Sold by the Toronto Type Foundry.
+   - Spent approx. 50 years as a general jobber for the *Pembroke Observer* newspaper
+   - Sold by the _Observer_ to a private literature printer
+   - Presented to Carleton Library by professor Michael Thompson
+   - Restored for opening of new library wing in February 1991.
+   - weighs approximately 3,000lbs
+
+As of 2026, the press is located in the Book Arts Lab on the second floor of MacOdrum library, with no plans to move it again any time soon. The press is still used regularly to take proofs and teach students about printing history. 
 
 ---
 
-### Scan #1
+### Scan #1: PolyCam, 150 frames
 
 <div id="#scan_1"></div> 
 
@@ -25,7 +36,7 @@ nav_title: "Explorer"
 
 ---
 
-### Scan 2
+### Scan 2: PolyCam, 150 frames
 
 <div id="scan_2"></div> 
 
@@ -36,7 +47,7 @@ nav_title: "Explorer"
 
 ---
 
-### Scan 3
+### Scan 3: PolyCam, 150 frames
 
 <div id="scan_3"></div> 
 
@@ -47,7 +58,7 @@ nav_title: "Explorer"
 
 ---
 
-### Scan 4
+### Scan 4: RealityScan, 240 frames
 
 <div id="scan_4"></div> 
 
@@ -58,7 +69,7 @@ nav_title: "Explorer"
 
 ---
 
-### Scan 5
+### Scan 5: PolyCam, 150 frames 
 
 <div id="scan_5"></div> 
 
