@@ -41,7 +41,7 @@ To learn about the press itself, I reached out to Senior Archivist Patti Harper 
 
 ## 3. Data Collection & Transformation
 
-I used PolyCam and RealityScan's built-in auto-capture software to scan the machine and construct the models, then used OptimizeGLB to reduce the sizes of my files to a size i could upload to GitHub. I can't upload the raw data from these scans because there is something like 900 pictures across 6-8 scan attempts and I don't know how to do that practically. 
+After much trial and error in hopes of capturing as much detail as possible in my finished model, I used PolyCam and RealityScan's built-in auto-capture software to scan the machine and construct the models, then used OptimizeGLB to reduce the sizes of my files to a size I could upload to GitHub. Then I used Dr. Graham's term project template, which included html for a 3D model viewer, to create a Github Pages site and host the models on. 
 
 </section>
 
@@ -49,9 +49,7 @@ I used PolyCam and RealityScan's built-in auto-capture software to scan the mach
 
 ## 4. Findings
 
-I found that I was unable to capture as much detail as I would have liked because I am unfamiliar with 3D modelling tools 
-
-The process of attempting to create a 3D model required a much more thorough and 
+I found that I was unable to capture as much detail as I would have liked because I am unfamiliar with 3D modelling tools. The process of attempting to create a 3D model required a much more thorough and detailed inspection of the press than simply photographing it would have, but also required a lot more work on the model component than on the machine itself which created a feeling of distance and separation from the object which was intended to be the focus of the project. 
 
 <!-- You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
 
