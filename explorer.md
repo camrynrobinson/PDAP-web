@@ -27,6 +27,10 @@ nav_title: "Explorer"
 
 ---
 
+![Chart description]({{ '/assets/images/files_for_C&P/CP-carleton-library-plaque.JPG' | relative_url }})
+
+---
+
 ### Scan 2
 
 <div id="scan_2"></div> 
@@ -35,6 +39,10 @@ nav_title: "Explorer"
    file="Press-2-smushed.glb"
    alt="scan of a 1916 platen printing press"
    caption="Figure 2: C&P Job Press; PolyCam - 150 frames. 11.16.26 (drag to rotate, scroll to zoom)." %}
+
+---
+
+
 
 ---
 
@@ -49,6 +57,10 @@ nav_title: "Explorer"
 
 ---
 
+
+
+---
+
 ### Scan 4
 
 <div id="scan_4"></div> 
@@ -57,6 +69,10 @@ nav_title: "Explorer"
    file="press-4-smushed.glb"
    alt="scan of a 1916 platen printing press"
    caption="Figure 4: C&P Job Press; RealityScan - 240 frames. 11.16.26. (drag to rotate, scroll to zoom)." %}
+
+---
+
+
 
 ---
 
