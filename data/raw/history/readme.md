@@ -1,1 +1,0 @@
-this is a folder for raw data related to the machine's history; the collection of information i was given by Larry Thompson and Patti Harper about the press, including oiling/maintenance manuals, images of the press in its previous location, a plaque, etc. 
